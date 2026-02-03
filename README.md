@@ -346,6 +346,20 @@ Arquivo Parquet:
 
 ---
 
+## ⚡ Metodologia de Desenvolvimento
+
+Este projeto adota uma abordagem moderna de engenharia de software, onde o foco humano está na **Arquitetura e Estratégia**, enquanto a IA atua na aceleração da codificação.
+
+* **Planejamento & Arquitetura (Humano):**
+    * Definição da arquitetura de Data Lake (Camadas Raw vs. Refined).
+    * Escolha da stack tecnológica (Python, Pandas, Parquet) visando otimização de custos e performance.
+    * Definição da lógica de transformação e modelagem de dados.
+* **Execução & Codificação (IA - Claude 3.5 Sonnet):**
+    * Geração de boilerplate e sintaxe de código baseada nos requisitos arquiteturais definidos.
+    * **Ganho de Produtividade:** O uso estratégico de IA permitiu reduzir o tempo de desenvolvimento de ~5 horas para ~1.5 horas, mantendo o foco na qualidade da solução.
+
+---
+
 ## 📝 Licença
 
 Este projeto é livre para uso educacional e comercial.
